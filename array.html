@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // number1
+        let number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        let doubleNumber = number.map(num => num * 2)
+        console.log(doubleNumber)
+         
+        // number2
+        let stundentScore = [45, 67, 89, 34, 90, 76, 54]
+        let filterstundentScore = stundentScore.filter(num => num > 60)
+        console.log(filterstundentScore)
+
+        // number3
+        let reducedScore = stundentScore.reduce( (x ,y) => x+y,0);
+        console.log( reducedScore);
+
+        // number4
+        let fruit = ['apple', 'banana', 'mango', 'orange', 'pear'];
+        let firstFruit = fruit.slice( 0, 3)
+        console.log(firstFruit)
+
+        // number5
+        fruit.splice(2, 1, 'grapes');
+        console.log(fruit);
+
+        // number 6
+        let num = [45, 67, 89, 34, 90, 76, 54]
+        let filNum = num.find( x => x > 80 );
+        console.log(filNum)
+    
+        // number7
+       fruit.forEach(fruit => {
+      console.log(fruit.toUpperCase());
+       })
+
+    //    number8
+    let name = ['John', 'Jane', 'Mark', 'Mary'];
+    let knowMark  = name.includes('Mark');
+    console.log(knowMark);
+
+    // number9
+    number.sort((a, b) => a - b);
+    console.log("9.", number);
+    
+    // number10
+    let colors1 = ['red', 'blue'];
+    let colors2 = ['green', 'yellow'];
+    let allColors = colors1.concat(colors2);
+      console.log("10.", allColors);  
+    </script>
+</body>
+</html>
